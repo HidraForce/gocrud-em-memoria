@@ -1,0 +1,184 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Creatures
+meta:
+  id: wrk_9decf398ad3944afb1ac28850893a0c9
+  created: 1779816166003
+  modified: 1779816166003
+  description: ""
+collection:
+  - url: http://localhost:2026/healthcheck
+    name: Health Check
+    meta:
+      id: req_272d001b04c8453abc44112dd571c534
+      created: 1779816212725
+      modified: 1779816262548
+      isPrivate: false
+      description: ""
+      sortKey: -1779816212725
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:2026/V1/creatures/
+    name: Get All
+    meta:
+      id: req_3cd3324c72ed40d1ad80c782cefe3f08
+      created: 1779816267667
+      modified: 1779816283643
+      isPrivate: false
+      description: ""
+      sortKey: -1779816267667
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:2026/V1/creatures/1
+    name: Get One
+    meta:
+      id: req_06bb8074a5954848b0bf7e05e5eb1bd1
+      created: 1779816297841
+      modified: 1779816300026
+      isPrivate: false
+      description: ""
+      sortKey: -1779816240196
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:2026/V1/creatures/
+    name: Create
+    meta:
+      id: req_17152670561e4a24a7947b59ad857dca
+      created: 1779816308852
+      modified: 1779816548370
+      isPrivate: false
+      description: ""
+      sortKey: -1779816308853
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "name": "Druid",
+          "description": "A bulky dude with a huge wooden staff",
+          "health": 80,
+          "attack": 200,
+          "defense": 60
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:2026/V1/creatures/1
+    name: Update
+    meta:
+      id: req_542ea0ad6b1749818ffa164c34f4214a
+      created: 1779816432706
+      modified: 1779816495769
+      isPrivate: false
+      description: ""
+      sortKey: -1779816432706
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "name": "Dragon",
+          "description": "A fierce fire-breathing dragon",
+          "health": 120,
+          "attack": 120,
+          "defense": 80
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:2026/V1/creatures/4
+    name: "Delete "
+    meta:
+      id: req_516df250f99149bdb0e9c1e2ae73cc77
+      created: 1779816503901
+      modified: 1779816567631
+      isPrivate: false
+      description: ""
+      sortKey: -1779816503901
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_7278db8e5907ac221b47a7c8c3eba7994a9053c4
+    created: 1779816166009
+    modified: 1779816166009
+environments:
+  name: Base Environment
+  meta:
+    id: env_7278db8e5907ac221b47a7c8c3eba7994a9053c4
+    created: 1779816166008
+    modified: 1779816166008
+    isPrivate: false
